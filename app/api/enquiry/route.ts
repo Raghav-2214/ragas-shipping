@@ -9,7 +9,7 @@ type EnquiryPayload = {
   message?: string
 }
 
-const recipient = "info@ragasgroups.com"
+const recipient = "director@ragasgroups.com"
 
 export async function POST(request: Request) {
   let payload: EnquiryPayload
